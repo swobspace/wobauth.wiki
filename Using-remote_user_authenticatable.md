@@ -3,7 +3,7 @@ If devise is configured to ignore case for authentication keys and you use remot
 ```ruby
 # config/initializers/devise_remote_user.rb
 DeviseRemoteUser.configure do |config|
-  config.env_key =  ->(env) { "#{env['REMOTE_USER'].downcase}" }
+  config.env_key =  ->(env) { "#{env['REMOTE_USER']}".downcase }
   ...
 end
 
